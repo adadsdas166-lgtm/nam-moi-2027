@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="theme-color" content="#0d1629">
+<title>Chúc mừng năm mới 2027</title>
+<meta name="claude:search" content="Thiệp chúc mừng năm mới 2027 dạng trang web tương tác, viết bằng tiếng Việt cho một người bạn thân. Người xem mở phong thư, đếm ngược giao thừa, bắn pháo hoa, lật ảnh xem lời nhắn, hái bao lì xì, đọc thư và thả đèn trời. Nền chuyển từ đêm xanh đậm sang bình minh màu kem. New Year greeting card, interactive photo letter.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='3' width='20' height='26' rx='3' fill='%23b3262e'/%3E%3Ccircle cx='16' cy='15' r='5' fill='%23f0c66e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Lora:ital,wght@0,500;0,600;1,500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dang-khoa">
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="hoa" viewBox="-12 -12 24 24">
+    <g fill="currentColor">
+      <ellipse cy="-6" rx="4.3" ry="5.4"/><ellipse cy="-6" rx="4.3" ry="5.4" transform="rotate(72)"/>
+      <ellipse cy="-6" rx="4.3" ry="5.4" transform="rotate(144)"/><ellipse cy="-6" rx="4.3" ry="5.4" transform="rotate(216)"/>
+      <ellipse cy="-6" rx="4.3" ry="5.4" transform="rotate(288)"/>
+    </g>
+    <circle r="2.6" fill="#a8431f"/>
+  </symbol>
+</svg>
+
+<!-- Màn 1: phong thư -->
+<div id="man-thu" class="man-thu">
+  <img class="nen" src="anh/3.webp" alt="" width="1080" height="1440">
+  <div class="man-thu__chu">
+    <h1 id="thu-tieu-de"></h1>
+    <p id="thu-mo-ta"></p>
+  </div>
+  <button id="mo-thu" class="phong-bi" type="button">
+    <span class="phong-bi__than" aria-hidden="true">
+      <span class="phong-bi__giay"><span id="bi-ten"></span></span>
+      <span class="phong-bi__truoc"></span>
+      <span class="phong-bi__nap"></span>
+      <svg class="phong-bi__dau"><use href="#hoa"/></svg>
+    </span>
+    <span class="phong-bi__nhan">Chạm để mở thư</span>
+  </button>
+</div>
+
+<button id="nut-nhac" class="nut-nhac" type="button" aria-pressed="false" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.6" fill="currentColor"/><circle cx="16.5" cy="16" r="2.6" fill="currentColor"/></svg>
+  <span>Tắt nhạc</span>
+</button>
+
+<main id="trang" inert>
+
+  <!-- Màn 2: giao thừa -->
+  <section id="giao-thua" class="giao-thua">
+    <img class="nen" src="anh/2.webp" alt="Đứng giữa căn phòng treo đầy chuỗi pha lê lấp lánh" width="1080" height="1440">
+    <canvas id="phao-hoa" aria-hidden="true"></canvas>
+    <div class="giao-thua__chu">
+      <h2 id="gt-tieu-de"></h2>
+      <div id="dem" class="dem" role="timer" aria-label="Đếm ngược tới năm mới">
+        <div><b id="d-gio">00</b><span>giờ</span></div>
+        <div><b id="d-phut">00</b><span>phút</span></div>
+        <div><b id="d-giay">00</b><span>giây</span></div>
+      </div>
+      <p id="gt-mo-ta"></p>
+      <div class="hang-nut">
+        <button id="ban-phao" class="nut nut--vang" type="button">Bắn pháo hoa</button>
+        <a class="nut nut--vien" href="#mo-dau">Đọc tiếp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="mo-dau" class="mo-dau">
+    <img class="hien" src="anh/1.webp" alt="Ngước nhìn những chuỗi pha lê phía trên" width="1080" height="1440" loading="lazy">
+    <div id="mo-dau-chu" class="mo-dau__chu hien"></div>
+  </section>
+
+  <!-- Màn 3: album -->
+  <section id="album" class="album">
+    <div id="mat-troi" class="mat-troi" aria-hidden="true"></div>
+    <div class="album__dau hien">
+      <h2>Mỗi tấm ảnh, một điều tớ mong</h2>
+      <p>Vuốt để sang ảnh khác. Càng xem, trời càng sáng.</p>
+    </div>
+    <div id="chong-anh" class="chong-anh"></div>
+    <p id="goi-y" class="goi-y"></p>
+    <div class="album__nut">
+      <button id="anh-truoc" class="nut nut--tron" type="button" aria-label="Ảnh trước"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button id="lat-anh" class="nut nut--dam" type="button">Lật ảnh</button>
+      <button id="anh-sau" class="nut nut--tron" type="button" aria-label="Ảnh sau"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+    <p id="dem-anh" class="dem-anh" aria-live="polite"></p>
+  </section>
+
+  <!-- Màn 4: hái lộc -->
+  <section id="hai-loc" class="hai-loc">
+    <div class="khung hien">
+      <h2>Hái lộc đầu năm</h2>
+      <p>Chọn bao cậu thích nhất trước. Còn nếu tham một chút thì hái hết cũng được, tớ không cản.</p>
+    </div>
+    <div class="canh-mai">
+      <svg class="canh-mai__canh" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-10 34C90 14 160 52 260 36S430 16 610 44" fill="none" stroke="#6b4632" stroke-width="7" stroke-linecap="round"/>
+        <path d="M120 33C150 8 176 8 198 2M388 28C420 8 440 10 462 2M300 34C322 56 346 58 366 68" fill="none" stroke="#6b4632" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <div class="canh-mai__hoa" aria-hidden="true"></div>
+      <div id="bao-lixi" class="bao-lixi"></div>
+    </div>
+    <div id="loi-loc" class="loi-loc" aria-live="polite"><p class="loi-loc__cho">Lộc của cậu sẽ hiện ở đây.</p></div>
+  </section>
+
+  <!-- Màn 5: góc bí mật -->
+  <section id="bi-mat" class="bi-mat">
+    <div class="khung hien">
+      <h2>Góc bí mật</h2>
+      <p>Phần này chỉ dành cho người trong ảnh. Nhấn giữ nút này để mở.</p>
+    </div>
+    <button id="giu-mo" class="giu-mo" type="button"><span class="giu-mo__day" aria-hidden="true"></span><span class="giu-mo__chu">Nhấn giữ để mở</span></button>
+    <div id="anh-bi-mat" class="anh-bi-mat"></div>
+    <p id="bi-mat-ket" class="bi-mat__ket" aria-live="polite"></p>
+  </section>
+
+  <!-- Màn 6: thư cuối và đèn trời -->
+  <section id="thu-cuoi" class="thu-cuoi">
+    <article class="to-thu hien">
+      <img src="anh/9.webp" alt="Mặc áo tím, đeo kính gọng mảnh, tay khẽ chạm cổ áo" width="1080" height="1440" loading="lazy">
+      <div id="to-thu-chu" class="to-thu__chu"></div>
+    </article>
+  </section>
+
+  <section id="den-troi" class="den-troi">
+    <div id="bau-troi" class="bau-troi" aria-hidden="true"></div>
+    <div class="den-troi__chu">
+      <h2 id="den-tieu-de"></h2>
+      <p id="den-mo-ta"></p>
+      <form id="form-uoc">
+        <label for="dieu-uoc">Điều ước của cậu</label>
+        <textarea id="dieu-uoc" rows="2" maxlength="80" required></textarea>
+        <button class="nut nut--vang" type="submit">Thả đèn</button>
+      </form>
+      <p id="den-xong" class="den-xong" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<button id="bao-giao-thua" class="bao-giao-thua" type="button" hidden>0:00 rồi! Lên xem pháo hoa</button>
+
+<script src="noi-dung.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
